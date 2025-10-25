@@ -1,0 +1,17 @@
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\bin\Debug\net8.0\AdopcionesLima.Persistence.deps.json
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\bin\Debug\net8.0\AdopcionesLima.Persistence.runtimeconfig.json
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\bin\Debug\net8.0\AdopcionesLima.Persistence.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\bin\Debug\net8.0\AdopcionesLima.Persistence.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\bin\Debug\net8.0\AdopcionesLima.Domain.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\bin\Debug\net8.0\AdopcionesLima.Domain.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.csproj.AssemblyReference.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.AssemblyInfoInputs.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.AssemblyInfo.cs
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.csproj.CoreCompileInputs.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\Adopcion.A952D1FC.Up2Date
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\refint\AdopcionesLima.Persistence.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\AdopcionesLima.Persistence.genruntimeconfig.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Persistemce\obj\Debug\net8.0\ref\AdopcionesLima.Persistence.dll

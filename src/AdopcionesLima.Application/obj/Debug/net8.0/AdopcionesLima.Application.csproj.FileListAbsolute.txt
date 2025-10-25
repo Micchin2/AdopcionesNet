@@ -1,0 +1,17 @@
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\bin\Debug\net8.0\AdopcionesLima.Application.deps.json
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\bin\Debug\net8.0\AdopcionesLima.Application.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\bin\Debug\net8.0\AdopcionesLima.Application.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\bin\Debug\net8.0\AdopcionesLima.Domain.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\bin\Debug\net8.0\AdopcionesLima.Persistence.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\bin\Debug\net8.0\AdopcionesLima.Domain.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\bin\Debug\net8.0\AdopcionesLima.Persistence.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\AdopcionesLima.Application.csproj.AssemblyReference.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\AdopcionesLima.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\AdopcionesLima.Application.AssemblyInfoInputs.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\AdopcionesLima.Application.AssemblyInfo.cs
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\AdopcionesLima.Application.csproj.CoreCompileInputs.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\Adopcion.CDDE3DBB.Up2Date
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\AdopcionesLima.Application.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\refint\AdopcionesLima.Application.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\AdopcionesLima.Application.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Application\obj\Debug\net8.0\ref\AdopcionesLima.Application.dll

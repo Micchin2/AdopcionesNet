@@ -1,0 +1,11 @@
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\bin\Debug\net8.0\AdopcionesLima.Domain.deps.json
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\bin\Debug\net8.0\AdopcionesLima.Domain.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\bin\Debug\net8.0\AdopcionesLima.Domain.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\AdopcionesLima.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\AdopcionesLima.Domain.AssemblyInfoInputs.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\AdopcionesLima.Domain.AssemblyInfo.cs
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\AdopcionesLima.Domain.csproj.CoreCompileInputs.cache
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\AdopcionesLima.Domain.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\refint\AdopcionesLima.Domain.dll
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\AdopcionesLima.Domain.pdb
+D:\proyectosMarcelo\Adopciones\src\AdopcionesLima.Domain\obj\Debug\net8.0\ref\AdopcionesLima.Domain.dll
